@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejemplo CSS # 1</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #555; margin: 0; padding: 20px; }
+        .container { max-width: 1000px; margin: auto; background-color: #777; padding: 20px; border: 5px solid #fff; }
+        header, footer { background-color: #dcb311; color: white; text-align: center; padding: 20px; font-weight: bold; }
+        header h1 { margin: 0; font-size: 2.5em; }
+        nav { display: flex; justify-content: space-between; margin: 20px 0; }
+        nav div { background: white; color: #dcb311; padding: 10px; width: 18%; text-align: center; border: 1px solid #333; }
+        .main-content { display: flex; gap: 20px; align-items: stretch; }
+        .col { background: white; padding: 15px; flex: 1; display: flex; flex-direction: column; }
+        .col-large { flex: 2; }
+        .col img { width: 100%; height: auto; margin-bottom: 15px; }
+        .btn { margin-top: auto; padding: 10px; text-align: center; background: #eee; border: 1px solid #ccc; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Power Grid Homepage</h1>
+        </header>
+        <nav>
+            <div>Home</div><div>About</div><div>Blog</div><div>Careers</div><div>Contact Us</div>
+        </nav>
+        <div class="main-content">
+            <div class="col">
+                <img src="https://picsum.photos/seed/picsum1/200/150" alt="img1">
+                <p>This is some awesome content that is on the page.</p>
+                <div class="btn">Go Somewhere</div>
+            </div>
+            <div class="col">
+                <img src="https://picsum.photos/seed/picsum2/200/150" alt="img2">
+                <p>This is more content than the previous box, but less than the next.</p>
+                <div class="btn">Click Me</div>
+            </div>
+            <div class="col col-large">
+                <img src="https://picsum.photos/seed/picsum3/400/250" alt="img3">
+                <p>We have lots of content here to show that content can grow, and everything can be the same size if you use flexbox. Even if this has tons of text, it will line up with the other sections.</p>
+                <div class="btn">Do Something</div>
+            </div>
+        </div>
+        <footer style="margin-top: 20px;">
+            <p>Copyright © 2016</p>
+        </footer>
+    </div>
+</body>
+</html>
